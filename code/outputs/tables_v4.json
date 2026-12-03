@@ -1,0 +1,199 @@
+{
+  "quadratic_orders": {
+    "O_K_disc_-3": {
+      "conductor": 1,
+      "h": 1,
+      "forms": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "O_3_disc_-27": {
+      "conductor": 3,
+      "h": 1,
+      "forms": [
+        [
+          1,
+          1,
+          7
+        ]
+      ]
+    },
+    "O_6_disc_-108": {
+      "conductor": 6,
+      "h": 3,
+      "forms": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          4,
+          -2,
+          7
+        ],
+        [
+          4,
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  "theorem_4_1_agl_checks": {
+    "3": {
+      "order": 6,
+      "center_size": 1
+    },
+    "5": {
+      "order": 20,
+      "center_size": 1
+    },
+    "7": {
+      "order": 42,
+      "center_size": 1
+    },
+    "11": {
+      "order": 110,
+      "center_size": 1
+    }
+  },
+  "theorem_4_2_nonvacuous_check": {
+    "prime_limit": 2000,
+    "inert_in_E0_over_E0p_count": 80,
+    "inert_sample": [
+      5,
+      17,
+      41,
+      47,
+      59,
+      83,
+      89,
+      101
+    ],
+    "nontriv_psi6_count": 101,
+    "nontriv_psi6_sample": [
+      13,
+      19,
+      37,
+      61,
+      67,
+      73,
+      79,
+      97
+    ],
+    "triv_psi6_split_count": 46,
+    "intersection_size": 0
+  },
+  "symbolic_identities": {
+    "three_lines_critical_sigma1": "(1 - theta1)/2",
+    "conservation_law_at_thetaM_1": "A + B < 1 (for B >= 2w)"
+  },
+  "table2_U120": {
+    "I_exact": 133.4861,
+    "sharp_cutoff": [
+      {
+        "M": 10,
+        "diff": -47.9756,
+        "cross": -80.19,
+        "quad": 32.2144,
+        "ratio_cross_over_quad": -2.4893,
+        "quad_times_sqrtM": 101.87
+      },
+      {
+        "M": 20,
+        "diff": -34.0541,
+        "cross": -58.0973,
+        "quad": 24.0432,
+        "ratio_cross_over_quad": -2.4164,
+        "quad_times_sqrtM": 107.52
+      },
+      {
+        "M": 40,
+        "diff": -25.1815,
+        "cross": -42.7,
+        "quad": 17.5186,
+        "ratio_cross_over_quad": -2.4374,
+        "quad_times_sqrtM": 110.8
+      },
+      {
+        "M": 80,
+        "diff": -19.7303,
+        "cross": -33.5459,
+        "quad": 13.8156,
+        "ratio_cross_over_quad": -2.4281,
+        "quad_times_sqrtM": 123.57
+      },
+      {
+        "M": 120,
+        "diff": -16.0908,
+        "cross": -27.5484,
+        "quad": 11.4576,
+        "ratio_cross_over_quad": -2.4044,
+        "quad_times_sqrtM": 125.51
+      },
+      {
+        "M": 200,
+        "diff": -11.3486,
+        "cross": -19.3169,
+        "quad": 7.9684,
+        "ratio_cross_over_quad": -2.4242,
+        "quad_times_sqrtM": 112.69
+      }
+    ],
+    "smooth_exp_cutoff": [
+      {
+        "M": 5,
+        "diff": 12.5718,
+        "cross": -4.6908,
+        "quad": 17.2626,
+        "ratio_cross_over_quad": -0.2717,
+        "quad_times_sqrtM": 38.6
+      },
+      {
+        "M": 10,
+        "diff": -2.6899,
+        "cross": -14.0706,
+        "quad": 11.3807,
+        "ratio_cross_over_quad": -1.2364,
+        "quad_times_sqrtM": 35.99
+      },
+      {
+        "M": 20,
+        "diff": -8.5542,
+        "cross": -16.2505,
+        "quad": 7.6963,
+        "ratio_cross_over_quad": -2.1115,
+        "quad_times_sqrtM": 34.42
+      },
+      {
+        "M": 40,
+        "diff": -9.909,
+        "cross": -15.422,
+        "quad": 5.513,
+        "ratio_cross_over_quad": -2.7974,
+        "quad_times_sqrtM": 34.87
+      },
+      {
+        "M": 80,
+        "diff": -8.9955,
+        "cross": -12.9168,
+        "quad": 3.9213,
+        "ratio_cross_over_quad": -3.294,
+        "quad_times_sqrtM": 35.07
+      },
+      {
+        "M": 120,
+        "diff": -8.1743,
+        "cross": -11.4746,
+        "quad": 3.3003,
+        "ratio_cross_over_quad": -3.4769,
+        "quad_times_sqrtM": 36.15
+      }
+    ]
+  }
+}
